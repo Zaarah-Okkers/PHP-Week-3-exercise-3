@@ -1,9 +1,14 @@
-<?php
-/**
- * Exercise 3: Operators and Conditional Logic
- * ---------------------------------------------
- * Run with: php exercise_3.php
- */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <?php
+    
+
 
 echo "=================================================\n";
 echo "Task 1: Simple Budget Calculator\n";
@@ -102,4 +107,6 @@ $finalAmount    = $purchaseAmount - $discountAmount;
 echo "Purchase Amount: R" . number_format($purchaseAmount, 2) . "\n";
 echo "Discount Rate: " . ($discountRate * 100) . "%\n";
 echo "Discount Amount: R" . number_format($discountAmount, 2) . "\n";
-echo "Final Amount: R" . number_format($finalAmount, 2) . "\n";
+echo "Final Amount: R" . number_format($finalAmount, 2) . "\n";?>
+</body>
+</html>
